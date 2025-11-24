@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "custom",
+
+    "TENANT_ID": "2f4941b3-c94d-40e3-a641-b0847b711b1a",
+    "API_CLIENT_ID": "f0c9e955-41bf-4545-a7ba-648313b70797",
+    "API_CLIENT_SECRET": "_bB8Q~aAqCOWbI5bwpJwRuTM2esMUfnpVJe~yc1L",
+    "EMAIL_CONNECTION_STRING": "xxxx",
+    "ANYTHING_ELSE": "xxxx"
+  }
+}
